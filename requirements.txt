@@ -1,0 +1,7 @@
+langgraph
+langchain
+fastapi
+uvicorn
+python-multipart
+elevenlabs
+dotenv
